@@ -9,7 +9,7 @@
 #include <QStringList>
 #include <QList>
 
-#include <templatedefines.h>
+#include <template_defines.h>
 #include "operation_procedure.h"
 
 /**

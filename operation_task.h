@@ -13,7 +13,7 @@
 #include <QString>
 #include <QScopedPointer>
 
-#include <templatedefines.h>
+#include <template_defines.h>
 
 #ifdef QT_DEBUG
 #  include <QDebug>

@@ -8,7 +8,7 @@
 #include <QList>
 #include <QString>
 
-#include <templatedefines.h>
+#include <template_defines.h>
 #include "operation_task.h"
 
 /**
